@@ -1,0 +1,36 @@
+:root{--bg:#f6f8fb;--fg:#17202e;--card:#fff;--bd:#d5dce6;--acc:#1c5fd6;--warn:#b42318;--ok:#067647;--mut:#5b6678}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+.hd,main,.ft{max-width:760px;margin:0 auto;padding:0 16px}
+.hd{padding-top:20px}
+h1{font-size:1.25rem;line-height:1.4;margin:0 0 8px}
+h2{font-size:1.05rem;margin:0 0 12px}
+.badge{display:inline-block;background:#fff4d6;color:#7a4b00;border:1px solid #f0c36d;border-radius:999px;padding:0 10px;font-size:.75rem;font-weight:700;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:16px 0}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+label{display:block;font-size:.85rem;color:var(--mut)}
+input[type=number]{display:block;width:100%;margin-top:4px;padding:10px;font-size:16px;border:1px solid var(--bd);border-radius:8px;color:var(--fg);background:#fff}
+.checks{display:grid;gap:8px;margin-top:14px}
+.checks label{color:var(--fg);font-size:.9rem}
+.checks input{margin-right:6px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+button{font:inherit;padding:10px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer}
+#reset{background:#fff;color:var(--acc)}
+#copied{color:var(--ok);font-size:.85rem}
+.alert{border-radius:8px;padding:10px 12px;margin:0 0 10px;font-size:.92rem;border:1px solid}
+.alert.warn{background:#fef3f2;border-color:#fda29b;color:#7a271a}
+.alert.info{background:#eff8ff;border-color:#84caff;color:#194185}
+.alert.ok{background:#ecfdf3;border-color:#75e0a7;color:#085d3a}
+.res{margin:0}
+.res div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--bd)}
+.res dt{color:var(--mut);font-size:.9rem}
+.res dd{margin:0;font-weight:700;text-align:right;overflow-wrap:anywhere}
+figure{margin:16px 0 0}
+figcaption{font-size:.85rem;color:var(--mut)}
+svg{width:100%;height:auto;display:block}
+.links{padding-left:1.2em;margin:0}
+.links li{margin:6px 0;overflow-wrap:anywhere}
+a{color:var(--acc)}
+.ft{font-size:.78rem;color:var(--mut);padding-bottom:32px}
